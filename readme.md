@@ -1,5 +1,5 @@
 # Tom McDougal
-This page features places to reach me
+This is my personal portfolio. I will describe my skills and showcase projects.
 ## Reach Out
 * [Email](thomasmcdougal@hotmail.com)
 * [My Personal Webpage](https://www.tommcdougal.com/)
